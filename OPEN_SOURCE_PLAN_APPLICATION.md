@@ -8,11 +8,11 @@ Academic Research Group Website Template / Yan Yabin Research Group Website
 
 ## Repository
 
-https://github.com/thyuu816-byte/research-group-site
+https://github.com/thyuu816-byte/academic-research-group-website-template
 
 ## Website
 
-Enter the current Netlify production URL.
+https://moonlit-pastelito-cbb5f5.netlify.app/
 
 ## Project description
 
@@ -36,4 +36,3 @@ The project is maintained for academic communication and open-source reuse. It h
 - Deploy this exact version on the Netlify production site.
 - Confirm the Netlify attribution is visible on the live homepage.
 - Confirm `LICENSE` and `CODE_OF_CONDUCT.md` are visible at the repository root.
-- Replace the website placeholder above with the live Netlify URL.
